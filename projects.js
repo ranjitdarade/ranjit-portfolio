@@ -6,7 +6,7 @@ window.PORTFOLIO_LINKS = {
   beautyWebsite: "https://kalyanimakeup.netlify.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacIz-gZIUumCjttv7ta2dG0pl5bpgRM8U_J1HFgVM_cZtnLP3sk6RrBg7Sytw_aem_yiTJrK99EM8ilDHglMTsqw",
   sneakerwala: "https://sites.google.com/view/sneakerwala/shop",
   skyline1: "https://sites.google.com/view/skylinecitycom/home",
-  skyline2: "https://skyline-city-reimagined.lovable.app/",
+  skyline2: "https://skylinecity.lovable.app/",
   metaBeauty: "https://sharayeh.com/en/public-view/94a9481e-d8d5-4b73-bb98-aa93f16b2757",
   metaShivshakti: "https://sharayeh.com/en/public-view/81101554-0ab5-44d0-8b26-8a87ababc675",
   googleHrm: "https://sharayeh.com/en/public-view/d7c68bb2-3807-4023-ab72-47e263ad5e12",
